@@ -19,7 +19,7 @@ removePathAccents: true
 ## ADVANCED
 ############################
 
-enableGitInfo: true
+enableGitInfo: false
 summaryLength: 30
 pagination:
   pagerSize: 10
