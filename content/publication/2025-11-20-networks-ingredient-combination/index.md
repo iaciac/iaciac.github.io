@@ -2,7 +2,7 @@
 title: "The networks of ingredient combinations as culinary fingerprints of world cuisines"
 authors: ["C. Caprioli", "S. Kulkarni", "F. Battiston", admin, "A. Santoro", "V. Latora"]
 date: "2025-11-20"
-doi: "https://doi.org/10.1038/s41538-025-00588-4"
+doi: "10.1038/s41538-025-00588-4"
 
 # Schedule page publish date (NOT publication's date).
 publishDate: "2025-11-20"

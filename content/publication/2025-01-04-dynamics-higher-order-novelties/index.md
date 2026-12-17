@@ -3,7 +3,7 @@ title: "The dynamics of higher-order novelties"
 authors: ["G. Di Bona","A. Bellina","G. De Marzo","A. Petralia",admin,"V. Latora"]
 
 date: "2025-01-04"
-doi: "https://doi.org/10.1038/s41467-024-55115-y"
+doi: "10.1038/s41467-024-55115-y"
 
 # Schedule page publish date (NOT publication's date).
 publishDate: "2025-01-04"

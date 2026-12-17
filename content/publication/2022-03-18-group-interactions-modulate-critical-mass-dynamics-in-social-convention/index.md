@@ -2,7 +2,7 @@
 title: "Group interactions modulate critical mass dynamics in social convention"
 authors: [admin, "G. Petri", "A. Baronchelli", "A. Barrat"]
 date: "2022-03-18"
-doi: "https://doi.org/10.1038/s42005-022-00845-y"
+doi: "10.1038/s42005-022-00845-y"
 
 # Schedule page publish date (NOT publication's date).
 publishDate: "2022-03-18"

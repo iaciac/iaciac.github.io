@@ -2,7 +2,7 @@
 title: "Social interactions affect discovery processes"
 authors: ["G. Di Bona", "E. Ubaldi", admin, "B. Monechi", "V. Latora", "V. Loreto"]
 date: "2022-02-11"
-doi: "https://doi.org/10.21105/joss.05162"
+doi: "10.48550/arXiv.2202.05099"
 
 # Schedule page publish date (NOT publication's date).
 publishDate: "2022-02-11"

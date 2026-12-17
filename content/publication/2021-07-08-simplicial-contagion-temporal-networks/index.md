@@ -3,7 +3,7 @@ title: "Simplicial contagion in temporal higher-order networks"
 authors: ["S. Chowdhary", "A. Kumar", "G. Cencetti", admin, "F. Battiston"]
 
 date: "2021-07-08"
-doi: "https://doi.org/10.1088/2632-072X/ac12bd"
+doi: "10.1088/2632-072X/ac12bd"
 
 # Schedule page publish date (NOT publication's date).
 publishDate: "2021-07-08"

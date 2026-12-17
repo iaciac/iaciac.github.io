@@ -2,7 +2,7 @@
 title: "The relationship between episcopal genealogy and ideology in the Roman Catholic Church"
 authors: ["M. Baratto", "I. Casanovas", "I. Decostanzi", "H. M. Borges", "S. M. Alcalá", "I. Stanzani", "A. Antonioni", admin, "M. Re Fiorentin", "E. Valdano"]
 date: "2025-06-30"
-doi: "https://doi.org/10.48550/arXiv.2506.22108"
+doi: "10.48550/arXiv.2506.22108"
 
 # Schedule page publish date (NOT publication's date).
 publishDate: "2025-06-30"

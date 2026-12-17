@@ -2,7 +2,7 @@
 title: "Disentangling the role of heterogeneity and hyperedge overlap in explosive contagion on higher-order networks"
 authors: ["F. Malizia", "A. Guzmán", admin, "I. Z. Kiss"]
 date: "2025-11-10"
-doi: "https://doi.org/10.1103/z3d5-94zb"
+doi: "10.1103/z3d5-94zb"
 
 # Schedule page publish date (NOT publication's date).
 publishDate: "2025-11-10"

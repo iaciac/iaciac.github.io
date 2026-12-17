@@ -3,7 +3,7 @@ title: "Inferring the latent network of pairwise mutualistic preferences from ob
 "
 authors: ["L. Federici", "E. Matechou", admin]
 date: "2026-09-19"
-doi: "https://doi.org/10.64898/2026.09.17.751682"
+doi: "10.64898/2026.09.17.751682"
 
 # Schedule page publish date (NOT publication's date).
 publishDate: "2026-09-19"

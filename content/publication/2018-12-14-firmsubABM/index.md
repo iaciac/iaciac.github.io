@@ -2,7 +2,7 @@
 title: "The role of tax havens and offshore financial centers in Asia-Pacific networks: evidence from firm-subsidiary connections"
 authors: ["K. Martinus", "T. Sigler", admin, "B. Derudder"]
 date: "2018-12-14"
-doi: "https://doi.org/10.1057/s41291-018-00051-1"
+doi: "10.1057/s41291-018-00051-1"
 
 # Schedule page publish date (NOT publication's date).
 publishDate: "2018-12-14"

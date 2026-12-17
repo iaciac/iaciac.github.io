@@ -2,7 +2,7 @@
 title: "Simplicially driven simple contagion"
 authors: ["M. Lucas", admin, "T. Robiglio", "A. Barrat", "G. Petri"]
 date: "2023-03-23"
-doi: "https://doi.org/10.1103/PhysRevResearch.5.013201"
+doi: "10.1103/PhysRevResearch.5.013201"
 
 # Schedule page publish date (NOT publication's date).
 publishDate: "2023-03-23"

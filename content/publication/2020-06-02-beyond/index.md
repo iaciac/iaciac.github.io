@@ -3,7 +3,7 @@ title: "Networks beyond pairwise interactions: structure and dynamics"
 authors: ["F. Battiston", "G. Cencetti", admin, "V. Latora", "M. Lucas", "A. Patania", "J.-G. Young","G. Petri"]
 
 date: "2020-06-02"
-doi: "https://doi.org/10.1016/j.physrep.2020.05.004"
+doi: "10.1016/j.physrep.2020.05.004"
 
 # Schedule page publish date (NOT publication's date).
 publishDate: "2020-06-02"

@@ -2,7 +2,7 @@
 title: "XGI: A Python package for higher-order interaction networks"
 authors: ["N. W. Landry", "M. Lucas", admin, "G. Petri", "A. Schwarze", "A. Patania", "L. Torres"]
 date: "2023-05-17"
-doi: "https://doi.org/10.21105/joss.05162"
+doi: "10.21105/joss.05162"
 
 # Schedule page publish date (NOT publication's date).
 publishDate: "2023-05-17"

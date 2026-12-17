@@ -3,7 +3,7 @@ title: "Influential groups for seeding and sustaining nonlinear contagion in het
 authors: ["G. St-Onge",admin,"V. Latora","A. Barrat","G. Petri", "A. Allard","L. Hébert-Dufresne"]
 
 date: "2022-01-17"
-doi: "https://doi.org/10.1038/s42005-021-00788-w"
+doi: "10.1038/s42005-021-00788-w"
 
 # Schedule page publish date (NOT publication's date).
 publishDate: "2022-01-17"

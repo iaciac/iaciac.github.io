@@ -2,7 +2,7 @@
 title: "Discovering the laws behind complex networked systems"
 authors: [admin, "E. Valdano"]
 date: "2026-01-05"
-doi: "hhttps://doi.org/10.1038/s43588-025-00929-z"
+doi: "10.1038/s43588-025-00929-z"
 
 # Schedule page publish date (NOT publication's date).
 publishDate: "2026-01-05"

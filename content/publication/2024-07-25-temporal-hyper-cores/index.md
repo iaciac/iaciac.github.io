@@ -2,7 +2,7 @@
 title: "The structural evolution of temporal hypergraphs through the lens of hyper-cores"
 authors: ["M. Mancastroppa", admin , "G. Petri", "A. Barrat"]
 date: "2024-07-25"
-doi: "https://doi.org/10.1140/epjds/s13688-024-00490-1"
+doi: "10.1140/epjds/s13688-024-00490-1"
 
 # Schedule page publish date (NOT publication's date).
 publishDate: "2024-07-25"

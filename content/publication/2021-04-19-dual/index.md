@@ -3,7 +3,7 @@ title: "On the dual nature of adoption processes in complex networks"
 authors: [admin, "V. Latora"]
 
 date: "2021-04-19"
-doi: "https://doi.org/10.1038/s41467-024-50918-5"
+doi: "10.3389/fphy.2021.604102"
 
 # Schedule page publish date (NOT publication's date).
 publishDate: "2021-04-19"

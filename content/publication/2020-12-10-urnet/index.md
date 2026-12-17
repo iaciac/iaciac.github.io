@@ -3,7 +3,7 @@ title: "Interactive discovery processes on complex networks"
 authors: [admin, "G. Di Bona", "E. Ubaldi", "V. Loreto", "V. Latora"]
 
 date: "2020-12-10"
-doi: "https://doi.org/10.1103/PhysRevLett.125.248301"
+doi: "10.1103/PhysRevLett.125.248301"
 
 # Schedule page publish date (NOT publication's date).
 publishDate: "2020-12-10"

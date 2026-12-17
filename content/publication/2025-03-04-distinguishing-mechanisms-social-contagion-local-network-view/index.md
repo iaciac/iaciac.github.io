@@ -2,7 +2,7 @@
 title: "Distinguishing mechanisms of social contagion from local network view"
 authors: ["E. Andres","G. Odor",admin,"M. Karsai"]
 date: "2025-03-04"
-doi: "https://doi.org/10.1038/s44260-025-00034-2"
+doi: "10.1038/s44260-025-00034-2"
 
 # Schedule page publish date (NOT publication's date).
 publishDate: "2025-03-04"

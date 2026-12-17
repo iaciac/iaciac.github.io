@@ -3,7 +3,7 @@ title: "Hyper-cores promote localization and efficient seeding in higher-order p
 authors: ["M. Mancastroppa", admin, "G. Petri", "A. Barrat"]
 
 date: "2023-10-06"
-doi: "https://doi.org/10.1038/s41467-023-41887-2"
+doi: "10.1038/s41467-023-41887-2"
 
 # Schedule page publish date (NOT publication's date).
 publishDate: "2023-10-06"

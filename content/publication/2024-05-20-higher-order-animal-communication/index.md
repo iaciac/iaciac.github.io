@@ -2,7 +2,7 @@
 title: "Not your private tête-à-tête: leveraging the power of higher-order networks to study animal communication"
 authors: [admin, "J. R. Foote", "N. H. Fefferman", "E. P. Derryberry", "M. J. Silk"]
 date: "2024-05-20"
-doi: "https://doi.org/10.1098/rstb.2023.0190"
+doi: "10.1098/rstb.2023.0190"
 
 # Schedule page publish date (NOT publication's date).
 publishDate: "2024-05-20"

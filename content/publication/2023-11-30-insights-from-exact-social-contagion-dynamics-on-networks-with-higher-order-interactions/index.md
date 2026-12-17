@@ -2,7 +2,7 @@
 title: "Insights from exact social contagion dynamics on networks with higher-order structures"
 authors: ["I. Z. Kiss", admin, "P. L. Simon", "N. Georgiou"]
 date: "2023-11-30"
-doi: "https://doi.org/10.1093/comnet/cnad044"
+doi: "10.1093/comnet/cnad044"
 
 
 # Schedule page publish date (NOT publication's date).

@@ -2,7 +2,7 @@
 title: "The structural architecture of international industry networks in the global economy"
 authors: ["T. Sigler", "K. Martinus", admin, "B. Derudder", "J. Loginova"]
 date: "2021-08-16"
-doi: "https://doi.org/10.1371/journal.pone.0255450"
+doi: "10.1371/journal.pone.0255450"
 
 # Schedule page publish date (NOT publication's date).
 publishDate: "2021-08-16"

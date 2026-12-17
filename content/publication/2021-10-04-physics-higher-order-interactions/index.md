@@ -3,7 +3,7 @@ title: "The physics of higher-order interactions in complex systems"
 authors: ["F. Battiston","E. Amico","A. Barrat","G. Bianconi","G. F. de Arruda","B. Franceschiello",admin,"S. Kéfi","V. Latora","Y. Moreno","M. M. Murray","T. P. Peixoto","F. Vaccarino","G. Petri"]
 
 date: "2021-10-04"
-doi: "https://doi.org/10.1038/s41467-019-10431-6"
+doi: "10.1038/s41567-021-01371-4"
 
 # Schedule page publish date (NOT publication's date).
 publishDate: "2021-10-04"

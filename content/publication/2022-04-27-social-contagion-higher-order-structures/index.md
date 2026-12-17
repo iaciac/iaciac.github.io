@@ -2,7 +2,7 @@
 title: "Social contagion on higher-order structures"
 authors: ["A. Barrat", "G.F. de Arruda", admin, "Y. Moreno"]
 date: "2022-04-27"
-doi: "https://doi.org/10.1007/978-3-030-91374-8_13"
+doi: "10.1007/978-3-030-91374-8_13"
 
 # Schedule page publish date (NOT publication's date).
 publishDate: "2022-04-27"

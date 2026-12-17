@@ -3,7 +3,7 @@ title: "Quantifying human performance in chess"
 authors: ["S. Chowdhary", admin, "F. Battiston"]
 
 date: "2023-02-06"
-doi: "https://doi.org/10.1038/s41598-023-27735-9"
+doi: "10.1038/s41598-023-27735-9"
 
 # Schedule page publish date (NOT publication's date).
 publishDate: "2023-02-06"

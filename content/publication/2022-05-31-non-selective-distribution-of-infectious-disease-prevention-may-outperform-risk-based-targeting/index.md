@@ -3,7 +3,7 @@ title: "Non-selective distribution of infectious disease prevention may outperfo
 authors: ["B. Steinegger", admin, "A. S. Teixeira", "A. Bracci", "P. Casanova-Ferrer", "A. Antonioni", "E. Valdano"]
 
 date: "2022-05-31"
-doi: "https://doi.org/10.1038/s41467-022-30639-3"
+doi: "10.1038/s41467-022-30639-3"
 
 # Schedule page publish date (NOT publication's date).
 publishDate: "2022-05-31"

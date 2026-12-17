@@ -3,7 +3,7 @@ title: "Simplicial models of social contagion"
 authors: [admin, "G. Petri", "A. Barrat", "V. Latora"]
 
 date: "2019-06-06"
-doi: "https://doi.org/10.1038/s41467-019-10431-6"
+doi: "10.1038/s41467-019-10431-6"
 
 # Schedule page publish date (NOT publication's date).
 publishDate: "2019-06-06"

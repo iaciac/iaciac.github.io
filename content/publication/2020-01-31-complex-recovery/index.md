@@ -2,7 +2,7 @@
 title: "Multilayer modeling of adoption dynamics in energy demand management"
 authors: [admin, "B. Schäfer", "E. Arcaute", "C. Beck", "V. Latora"]
 date: "2020-01-31"
-doi: "https://doi.org/10.1063/1.5122313"
+doi: "10.1063/1.5122313"
 
 
 # Schedule page publish date (NOT publication's date).

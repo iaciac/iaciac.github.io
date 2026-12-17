@@ -3,7 +3,7 @@ title: "The temporal dynamics of group interactions in higher-order social netwo
 authors: [admin,"M. Karsai","A. Barrat"]
 
 date: "2024-08-27"
-doi: "https://doi.org/10.1038/s41467-024-50918-5"
+doi: "10.1038/s41467-024-50918-5"
 
 # Schedule page publish date (NOT publication's date).
 publishDate: "2024-08-27"

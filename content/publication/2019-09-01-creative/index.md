@@ -7,7 +7,7 @@ title: "Creative Connectivity Project - A network based approach to understand c
 authors: ["V. S. Torrisi", "S. Manfredi", admin, "V. Latora"]
 
 date: '2019-09-01'
-doi: "https://doi.org/10.35199/epde2019.24"
+doi: "10.35199/epde2019.24"
 
 # Schedule page publish date (NOT publication's date).
 publishDate: '2019-09-01'

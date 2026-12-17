@@ -2,7 +2,7 @@
 title: "Modeling the Spread of Misfolded Proteins in Alzheimer’s Disease using Higher-Order Simplicial Complex Contagion"
 authors: ["M. Wardynski", admin, "G. Petri", "V. Latora", "A. Crimi"]
 date: "2025-12-03"
-doi: "https://doi.org/10.1109/EMBC58623.2025.11253716"
+doi: "10.1109/EMBC58623.2025.11253716"
 
 # Schedule page publish date (NOT publication's date).
 publishDate: "2025-12-03"

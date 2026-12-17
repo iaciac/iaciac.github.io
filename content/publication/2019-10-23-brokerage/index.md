@@ -3,7 +3,7 @@ title: "The brokerage role of small states and territories in global corporate n
 authors: ["K. Martinus", "T. Sigler", "admin", "B. Derudder"]
 
 date: "2019-10-23"
-doi: "https://doi.org/10.1111/grow.12336"
+doi: "10.1111/grow.12336"
 
 # Schedule page publish date (NOT publication's date).
 publishDate: "2019-10-23"
