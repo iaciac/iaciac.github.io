@@ -84,7 +84,7 @@ highlight_name: true
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-  - Principal Investigators
+  - Principal Investigator
 ---
 
 I am a physicist with a strong interest in applied sciences. My research deals with **Complex Networks**, **Data Science** and their application to the study and modeling of social and urban systems.
