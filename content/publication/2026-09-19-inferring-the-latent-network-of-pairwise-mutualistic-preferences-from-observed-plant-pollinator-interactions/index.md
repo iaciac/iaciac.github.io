@@ -24,9 +24,9 @@ summary: ""
 tags: ["mutualistic networks", "plant–pollinator", "Bayesian modelling", "ecology", "Ecological networks"]
 featured: false
 
-# links:
-# - name: ""
-#   url: ""
+links:
+- name: Blog post
+  url: /posts/pollinator-preferences/
 url_pdf: "https://www.biorxiv.org/content/10.64898/2026.09.17.751682v1"
 url_code: 
 url_dataset: ''

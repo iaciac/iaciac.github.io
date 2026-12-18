@@ -24,9 +24,9 @@ summary: ""
 tags: ["Higher-order", "Hypergraphs", "Tipping point", "Social dynamics", "Naming game", "Social convention", "Contagion and tipping points", "Social networks and group interactions"]
 featured: false
 
-# links:
-# - name: ""
-#   url: ""
+links:
+- name: Blog post
+  url: /posts/group-interactions-modulate-critical-mass-dynamics-in-social-convention/
 url_pdf: "https://www.nature.com/articles/s42005-022-00845-y"
 url_code: "https://github.com/iaciac/higher-order-NG"
 url_dataset: ''

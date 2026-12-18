@@ -25,9 +25,9 @@ summary: ""
 tags: ["adoption", "Social contagion", "Spreading", "Discoveries", "Social dynamics", "Contagion and tipping points", "Discovery and innovation"]
 featured: false
 
-# links:
-# - name: ""
-#   url: ""
+links:
+- name: Blog post
+  url: /posts/dual/
 url_pdf: "https://www.frontiersin.org/articles/10.3389/fphy.2021.604102/full"
 url_code: 
 url_dataset: ''

@@ -25,9 +25,9 @@ summary: ""
 tags: ["Innovation", "Urns", "Reinforcement", "Heaps", "Complex networks", "Discoveries", "Discovery and innovation"]
 featured: true
 
-# links:
-# - name: ""
-#   url: ""
+links:
+- name: Blog post
+  url: /posts/urnet/
 url_pdf: https://journals.aps.org/prl/pdf/10.1103/PhysRevLett.125.248301
 url_code: 'https://github.com/iaciac/interacting-discovery-processes-on-complex-networks'
 url_dataset: ''

@@ -25,9 +25,9 @@ summary: ""
 tags: ["Higher-order", "Social dynamics", "Hypergraphs", "Time", "Social networks and group interactions"]
 featured: true
 
-# links:
-# - name: ""
-#   url: ""
+links:
+- name: Blog post
+  url: /posts/temp-dyn-groups/
 url_pdf: "https://www.nature.com/articles/s41467-024-50918-5"
 url_code: "https://github.com/iaciac/temporal-group-interactions"
 url_dataset: ''

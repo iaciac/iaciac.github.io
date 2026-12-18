@@ -25,9 +25,9 @@ summary: ""
 tags: ["Higher-order", "Review", "Complex Systems", "Structure", "Dynamics", "Social networks and group interactions"]
 featured: true
 
-# links:
-# - name: ""
-#   url: ""
+links:
+- name: Blog post
+  url: /posts/beyond/
 url_pdf: "https://www.sciencedirect.com/science/article/pii/S0370157320302489"
 url_code: 
 url_dataset: ''
