@@ -20,7 +20,7 @@ organizations:
     url: "https://www.nulondon.ac.uk/"
 
 # Short bio (displayed in user profile at end of posts)
-bio: My research interests include complex networks, social systems, and cities.
+bio: I am a physicist working on interdisciplinary applications of complex networks, from social to ecological systems.
 
 interests:
   - Network Science
@@ -87,7 +87,7 @@ user_groups:
   - Principal Investigator
 ---
 
-I am a physicist with a strong interest in applied sciences. My research deals with **Complex Networks**, **Data Science** and their application to the study and modeling of social and urban systems.
+I am a physicist with a strong interest in interdisciplinary applications. My research combines network science, mathematical modelling and data to study social and ecological systems, from group interactions, contagion and discovery processes to food and animal behaviour. More on the [research themes](/research/).
 
 I am an Associate Professor in the [Network Science Institute](https://www.networkscienceinstitute.org/) at [Northeastern University London](https://www.nulondon.ac.uk/) and Affiliated Faculty in the [Department of Physics](https://cos.northeastern.edu/physics/) at [Northeastern University](https://www.northeastern.edu/).
 
@@ -97,11 +97,9 @@ I serve as:
 - An elected member of the **Council** of the [**Complex Systems Society**](https://cssociety.org/).
 - A member of the **Executive Committee** of the [**British Chapter of the Network Science Society**](https://www.netsci.uk/).
 - **Associate Editor** of the journal [**Advances in Complex Systems**](https://www.worldscientific.com/worldscinet/acs).
+- Co-founder and **Secretary** of [**Complexity Next Gen**](https://www.complexitynextgen.org/), a non-profit association training early-career researchers in complex systems.
 
-Over the last years I co-organized two focussed satellite events that take place each year:
-
-- [TopoNets](https://sites.google.com/view/toponets2025/home-page) at the annual **Conference on Network Science** (NetSci).
-- [CRAB: Complexity Research in Animal Behaviour](https://sites.google.com/view/crab2025/home) at the annual **Conference on Complex Systems** (CCS).
+I also help build and run initiatives for the complex systems community, including the Complexity 72h and Complexity Meets Heritage workshops, and the satellite events CRAB (which I co-founded) and TopoNets. More on the [Community](/community/) page.
 
 ---
 
