@@ -94,6 +94,8 @@ sections:
         gradient_end: '#ffffff'
         gradient_start: '#d9efff'
         text_color_light: false
+      spacing:
+        padding: ['40px', '0', '40px', '0']
 
   - block: markdown
     id: pi
