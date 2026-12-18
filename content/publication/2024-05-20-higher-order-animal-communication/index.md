@@ -21,7 +21,7 @@ abstract: "Animal communication is frequently studied with conventional network 
 # Summary. An optional shortened abstract.
 summary: ""
 
-tags: ["Higher-order", "Complex networks", "Complex Systems", "Simplicial complex", "Hypergraphs", "Animal communication", "Animal behaviour"]
+tags: ["Higher-order", "Complex networks", "Complex Systems", "Simplicial complex", "Hypergraphs", "Animal communication", "Animal behaviour", "Social networks and group interactions"]
 featured: false
 
 # links:

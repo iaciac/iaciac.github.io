@@ -21,7 +21,7 @@ abstract: "We introduce group-based compartmental modeling (GBCM), a mean-field 
 # Summary. An optional shortened abstract.
 summary: ""
 
-tags: ["Higher-order", "Social contagion", "Simplicial complex", "Social dynamics"]
+tags: ["Higher-order", "Social contagion", "Simplicial complex", "Social dynamics", "Contagion and tipping points", "Social networks and group interactions"]
 featured: true
 
 # links:

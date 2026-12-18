@@ -21,7 +21,7 @@ abstract: Our network of acquaintances determines how we get exposed to ideas,  
 # Summary. An optional shortened abstract.
 summary: ""
 
-tags: ["Urns", "Random walk", "Social contagion", "Heaps", "Discoveries", "Social dynamics"]
+tags: ["Urns", "Random walk", "Social contagion", "Heaps", "Discoveries", "Social dynamics", "Discovery and innovation"]
 featured: false
 
 # links:

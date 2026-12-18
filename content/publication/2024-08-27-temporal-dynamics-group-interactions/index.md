@@ -22,7 +22,7 @@ abstract: Representing social systems as networks, starting from the interaction
 # Summary. An optional shortened abstract.
 summary: ""
 
-tags: ["Higher-order", "Social dynamics", "Hypergraphs", "Time"]
+tags: ["Higher-order", "Social dynamics", "Hypergraphs", "Time", "Social networks and group interactions"]
 featured: true
 
 # links:

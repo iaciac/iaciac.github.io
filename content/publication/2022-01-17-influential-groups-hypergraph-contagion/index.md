@@ -22,7 +22,7 @@ abstract: "Contagion phenomena are often the results of multibody interactionsâ€
 # Summary. An optional shortened abstract.
 summary: ""
 
-tags: ["Higher-order", "Social contagion",  "Social dynamics", "Hypergraphs"]
+tags: ["Higher-order", "Social contagion", "Social dynamics", "Hypergraphs", "Contagion and tipping points", "Social networks and group interactions"]
 featured: false
 
 # links:

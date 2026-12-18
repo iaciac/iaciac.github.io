@@ -21,7 +21,7 @@ abstract: "How can minorities of individuals overturn social conventions? The th
 # Summary. An optional shortened abstract.
 summary: ""
 
-tags: ["Higher-order", "Hypergraphs", "Tipping point", "Social dynamics", "Naming game", "Social convention"]
+tags: ["Higher-order", "Hypergraphs", "Tipping point", "Social dynamics", "Naming game", "Social convention", "Contagion and tipping points", "Social networks and group interactions"]
 featured: false
 
 # links:

@@ -22,7 +22,7 @@ abstract: "Recently, there has been an increasing interest in studying dynamical
 # Summary. An optional shortened abstract.
 summary: ""
 
-tags: ["Higher-order", "Social contagion", "Simplicial complex", "Social dynamics"]
+tags: ["Higher-order", "Social contagion", "Simplicial complex", "Social dynamics", "Contagion and tipping points"]
 featured: false
 
 # links:

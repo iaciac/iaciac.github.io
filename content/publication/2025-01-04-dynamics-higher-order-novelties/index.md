@@ -22,7 +22,7 @@ abstract: "Studying how we explore the world in search of novelties is key to un
 # Summary. An optional shortened abstract.
 summary: ""
 
-tags: ["Random walk", "Reinforcement", "Heaps", "Complex networks", "Discoveries"]
+tags: ["Random walk", "Reinforcement", "Heaps", "Complex networks", "Discoveries", "Discovery and innovation"]
 featured: true
 
 # links:

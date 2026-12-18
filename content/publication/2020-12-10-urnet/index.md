@@ -22,7 +22,7 @@ abstract: Innovation is the driving force of human progress. Recent urn models r
 # Summary. An optional shortened abstract.
 summary: ""
 
-tags: ["Innovation", "Urns", "Reinforcement", "Heaps", "Complex networks", "Discoveries"]
+tags: ["Innovation", "Urns", "Reinforcement", "Heaps", "Complex networks", "Discoveries", "Discovery and innovation"]
 featured: true
 
 # links:

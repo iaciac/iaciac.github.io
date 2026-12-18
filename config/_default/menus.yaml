@@ -10,6 +10,9 @@ main:
   - name: Home
     url: .
     weight: 10
+  - name: Research
+    url: research
+    weight: 15
   - name: News
     url: news
     weight: 20

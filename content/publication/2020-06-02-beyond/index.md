@@ -22,7 +22,7 @@ abstract: "The complexity of many biological, social and technological systems s
 # Summary. An optional shortened abstract.
 summary: ""
 
-tags: ["Higher-order", "Review", "Complex Systems", "Structure", "Dynamics"]
+tags: ["Higher-order", "Review", "Complex Systems", "Structure", "Dynamics", "Social networks and group interactions"]
 featured: true
 
 # links:

@@ -21,7 +21,7 @@ abstract: "Investigating how different ingredients are combined in popular dishe
 # Summary. An optional shortened abstract.
 summary: ""
 
-tags: ["Complex networks", "Food"]
+tags: ["Complex networks", "Food", "Network gastronomy"]
 featured: false
 
 # links:

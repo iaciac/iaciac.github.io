@@ -21,7 +21,7 @@ abstract: The richness of many complex systems stems from the interactions among
 # Summary. An optional shortened abstract.
 summary: ""
 
-tags: ["Higher-order", "Social dynamics", "Hypergraphs", "Time"]
+tags: ["Higher-order", "Social dynamics", "Hypergraphs", "Time", "Social networks and group interactions"]
 featured: false
 
 # links:

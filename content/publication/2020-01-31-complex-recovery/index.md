@@ -22,7 +22,7 @@ abstract: "Due to the emergence of new technologies, the whole electricity syste
 # Summary. An optional shortened abstract.
 summary: ""
 
-tags: ["Multiplex networks", "Social contagion", "Social dynamics", "Spreading", "Power grid", "Cities"]
+tags: ["Multiplex networks", "Social contagion", "Social dynamics", "Spreading", "Power grid", "Cities", "Contagion and tipping points"]
 featured: false
 
 # links:

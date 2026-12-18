@@ -21,7 +21,7 @@ abstract: "Neurodegenerative diseases are characterized by complex proteins misf
 # Summary. An optional shortened abstract.
 summary: ""
 
-tags: ["Higher-order", "Spreading", "Protein misfolding", "Alzheimer"]
+tags: ["Higher-order", "Spreading", "Protein misfolding", "Alzheimer", "Contagion and tipping points"]
 featured: false
 
 # links:

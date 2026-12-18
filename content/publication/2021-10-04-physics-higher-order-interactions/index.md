@@ -22,7 +22,7 @@ abstract: "Complex networks have become the main paradigm for modelling the dyna
 # Summary. An optional shortened abstract.
 summary: ""
 
-tags: ["Higher-order", "Complex networks", "Complex Systems", "Simplicial complex", "Hypergraphs","TDA"]
+tags: ["Higher-order", "Complex networks", "Complex Systems", "Simplicial complex", "Hypergraphs", "TDA", "Social networks and group interactions"]
 featured: true
 
 # links:

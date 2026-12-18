@@ -22,7 +22,7 @@ abstract: "Sexual contacts are the main spreading route of HIV. This puts sex wo
 # Summary. An optional shortened abstract.
 summary: ""
 
-tags: ["Temporal network", "Spreading", "HIV", "Epidemics"]
+tags: ["Temporal network", "Spreading", "HIV", "Epidemics", "Contagion and tipping points"]
 featured: false
 
 # links:

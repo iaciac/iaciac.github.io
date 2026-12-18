@@ -26,7 +26,7 @@ abstract: "Creativity, technology and innovation are the main driving forces of 
 # Summary. An optional shortened abstract.
 summary: 
 
-tags: ["Multiplex networks", "Creativity", "Team", "Social dynamics"]
+tags: ["Multiplex networks", "Creativity", "Team", "Social dynamics", "Social networks and group interactions"]
 
 # Display this page in the Featured widget?
 featured: false

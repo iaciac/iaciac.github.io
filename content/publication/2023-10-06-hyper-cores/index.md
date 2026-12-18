@@ -22,7 +22,7 @@ abstract: "Going beyond networks, to include higher-order interactions of arbitr
 # Summary. An optional shortened abstract.
 summary: ""
 
-tags: ["Higher-order", "Complex networks", "Social dynamics", "Hypergraphs", "Network structure", "Cores"]
+tags: ["Higher-order", "Complex networks", "Social dynamics", "Hypergraphs", "Network structure", "Cores", "Social networks and group interactions", "Contagion and tipping points"]
 featured: true
 
 # links:

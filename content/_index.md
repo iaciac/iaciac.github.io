@@ -20,7 +20,9 @@ sections:
       text: |
         <br>
         
-        Welcome! Our group uses an interdisciplinary approach that combines physics, mathematics, data, and network science to provide insights into the complexity of **social systems and behaviors**, particularly in the areas of behavioral contagion, discovery processes, and group dynamics.
+        Welcome! We use physics, mathematics, data and network science to understand how **social and ecological systems** behave, from groups and contagion to discovery processes.
+
+        Our approach is deeply interdisciplinary: we apply network science to questions ranging from gastronomy and culture to animal behaviour and ecology.
 
         We are part of the [Network Science Institute](https://www.networkscienceinstitute.org/) at [Northeastern University London](https://www.nulondon.ac.uk/).
     design:
@@ -30,6 +32,94 @@ sections:
         #'#d9efff'
         text_color_light: false
   
+  - block: markdown
+    id: themes
+    content:
+      title: Research themes
+      text: |
+        <div class="theme-grid">
+          <a class="theme-card g1" href="/research/#social-networks-and-group-interactions">
+            <div class="theme-band"><i class="fas fa-users"></i></div>
+            <div class="theme-body">
+              <h3>Social networks and group interactions</h3>
+              <p>How do social ties and groups form, evolve and shape what individuals do?</p>
+              <span class="theme-more">Explore&nbsp;›</span>
+            </div>
+          </a>
+          <a class="theme-card g2" href="/research/#contagion-and-tipping-points">
+            <div class="theme-band"><i class="fas fa-virus"></i></div>
+            <div class="theme-body">
+              <h3>Contagion and tipping points</h3>
+              <p>How do behaviours, norms and diseases spread, and why do some catch on suddenly?</p>
+              <span class="theme-more">Explore&nbsp;›</span>
+            </div>
+          </a>
+          <a class="theme-card g3" href="/research/#discovery-and-innovation">
+            <div class="theme-band"><i class="fas fa-lightbulb"></i></div>
+            <div class="theme-body">
+              <h3>Discovery and innovation</h3>
+              <p>How do people and societies discover the new, and how does each novelty open the door to the next?</p>
+              <span class="theme-more">Explore&nbsp;›</span>
+            </div>
+          </a>
+          <a class="theme-card g4" href="/research/#network-gastronomy">
+            <div class="theme-band"><i class="fas fa-utensils"></i></div>
+            <div class="theme-body">
+              <h3>Network gastronomy</h3>
+              <p>How do we cook, from the ingredients we combine to the culinary traditions of world cuisines?</p>
+              <span class="theme-more">Explore&nbsp;›</span>
+            </div>
+          </a>
+          <a class="theme-card g5" href="/research/#ecological-networks">
+            <div class="theme-band"><i class="fas fa-leaf"></i></div>
+            <div class="theme-body">
+              <h3>Ecological networks</h3>
+              <p>How do species depend on one another, and how can we uncover hidden interactions from incomplete field observations?</p>
+              <span class="theme-more">Explore&nbsp;›</span>
+            </div>
+          </a>
+          <a class="theme-card g6" href="/research/#animal-behaviour">
+            <div class="theme-band"><i class="fas fa-crow"></i></div>
+            <div class="theme-body">
+              <h3>Animal behaviour</h3>
+              <p>How do animals communicate, coordinate and decide together, and what can their interaction networks reveal?</p>
+              <span class="theme-more">Explore&nbsp;›</span>
+            </div>
+          </a>
+        </div>
+        <p class="theme-all"><a href="/research/">All research themes&nbsp;›</a></p>
+    design:
+      columns: '1'
+      background:
+        gradient_end: '#ffffff'
+        gradient_start: '#d9efff'
+        text_color_light: false
+
+  - block: markdown
+    id: pi
+    content:
+      title:
+      text: |
+        <div class="pi-strip">
+          <img src="/author/iacopo-iacopini/avatar.jpg" alt="Iacopo Iacopini" class="pi-photo">
+          <div class="pi-text">
+            <div class="pi-name">Iacopo Iacopini</div>
+            <div class="pi-role">Associate Professor of Network Science · Network Science Institute, Northeastern University London</div>
+            <p class="pi-bio">I am a physicist working on interdisciplinary applications of complex networks, from social to ecological systems. <a href="/about/" class="pi-more">More about me&nbsp;›</a></p>
+            <div class="pi-links">
+              <a href="https://scholar.google.co.uk/citations?user=2I-lM40AAAAJ"><i class="fas fa-graduation-cap"></i> Scholar</a>
+              <a href="https://orcid.org/0000-0001-8794-6410"><i class="fab fa-orcid"></i> ORCID</a>
+              <a href="https://github.com/iaciac"><i class="fab fa-github"></i> GitHub</a>
+              <a href="https://www.linkedin.com/in/iacopiniiacopo"><i class="fab fa-linkedin"></i> LinkedIn</a>
+              <a href="https://bsky.app/profile/iaciac.bsky.social"><i class="fas fa-cloud"></i> Bluesky</a>
+            </div>
+          </div>
+        </div>
+    design:
+      columns: '1'
+      spacing:
+        padding: ['30px', '0', '30px', '0']
+
   - block: collection
     content:
       title: Latest News

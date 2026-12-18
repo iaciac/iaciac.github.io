@@ -22,7 +22,7 @@ abstract: "Complex networks represent the natural backbone to study epidemic pro
 # Summary. An optional shortened abstract.
 summary: ""
 
-tags: ["Higher-order", "Social contagion", "Simplicial complex", "Social dynamics", "Temporal networks"]
+tags: ["Higher-order", "Social contagion", "Simplicial complex", "Social dynamics", "Temporal networks", "Contagion and tipping points", "Social networks and group interactions"]
 featured: false
 
 # links:

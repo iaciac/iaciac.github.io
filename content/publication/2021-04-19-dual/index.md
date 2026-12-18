@@ -22,7 +22,7 @@ abstract: "Adoption processes in socio-technological systems have been widely st
 # Summary. An optional shortened abstract.
 summary: ""
 
-tags: ["adoption", "Social contagion", "Spreading", "Discoveries", "Social dynamics"]
+tags: ["adoption", "Social contagion", "Spreading", "Discoveries", "Social dynamics", "Contagion and tipping points", "Discovery and innovation"]
 featured: false
 
 # links:

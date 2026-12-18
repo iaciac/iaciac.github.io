@@ -22,7 +22,7 @@ abstract: "Epidemic control often requires optimal distribution of available vac
 # Summary. An optional shortened abstract.
 summary: ""
 
-tags: ["Spreading", "HIV", "Epidemics", "Vaccination", "PrEP"]
+tags: ["Spreading", "HIV", "Epidemics", "Vaccination", "PrEP", "Contagion and tipping points"]
 featured: true
 
 # links:

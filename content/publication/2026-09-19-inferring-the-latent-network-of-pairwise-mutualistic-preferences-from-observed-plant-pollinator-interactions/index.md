@@ -22,7 +22,7 @@ abstract: "Plant–pollinator communities are typically represented as bipartite
 # Summary. An optional shortened abstract.
 summary: ""
 
-tags: ["mutualistic networks", "plant–pollinator", "Bayesian modelling", "ecology"]
+tags: ["mutualistic networks", "plant–pollinator", "Bayesian modelling", "ecology", "Ecological networks"]
 featured: false
 
 # links:

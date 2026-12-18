@@ -21,7 +21,7 @@ abstract: "The adoption of individual behavioural patterns is largely determined
 # Summary. An optional shortened abstract.
 summary: ""
 
-tags: ["Social dynamics", "Social contagion", "Spreading"]
+tags: ["Social dynamics", "Social contagion", "Spreading", "Contagion and tipping points"]
 featured: false
 
 # links:

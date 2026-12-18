@@ -22,7 +22,7 @@ abstract: "Complex networks have been successfully used to describe the spread o
 # Summary. An optional shortened abstract.
 summary: ""
 
-tags: ["Higher-order", "Social contagion", "Simplicial complex", "Social dynamics"]
+tags: ["Higher-order", "Social contagion", "Simplicial complex", "Social dynamics", "Contagion and tipping points", "Social networks and group interactions"]
 featured: true
 
 # links:

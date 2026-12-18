@@ -21,7 +21,7 @@ abstract: "Single contagion processes are known to display a continuous transiti
 # Summary. An optional shortened abstract.
 summary: ""
 
-tags: ["Higher-order", "Social contagion", "Simplicial complex", "Social dynamics"]
+tags: ["Higher-order", "Social contagion", "Simplicial complex", "Social dynamics", "Contagion and tipping points", "Social networks and group interactions"]
 featured: false
 
 # links:

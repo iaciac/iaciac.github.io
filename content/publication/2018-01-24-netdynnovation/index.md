@@ -22,7 +22,7 @@ abstract: "We introduce a model for the emergence of innovations, in which cogni
 # Summary. An optional shortened abstract.
 summary: ""
 
-tags: ["Random walk","Innovation", "Urns", "Reinforcement", "Heaps", "Complex networks", "Discoveries"]
+tags: ["Random walk", "Innovation", "Urns", "Reinforcement", "Heaps", "Complex networks", "Discoveries", "Discovery and innovation"]
 featured: true
 
 # links:

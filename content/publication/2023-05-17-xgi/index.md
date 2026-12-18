@@ -21,7 +21,7 @@ abstract: CompleX Group Interactions (XGI) is a library for analyzing higher-ord
 # Summary. An optional shortened abstract.
 summary: ""
 
-tags: ["Higher-order", "Hypergraphs", "Complex networks", "Simplicial complex", "Coding", "Python"]
+tags: ["Higher-order", "Hypergraphs", "Complex networks", "Simplicial complex", "Coding", "Python", "Social networks and group interactions"]
 featured: false
 
 # links:
