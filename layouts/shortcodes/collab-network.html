@@ -1,0 +1,141 @@
+{{- /* Co-authorship network, built automatically from content/publication. Colours follow the research themes. */ -}}
+{{- $themes := slice "Social networks and group interactions" "Contagion and tipping points" "Discovery and innovation" "Network gastronomy" "Ecological networks" "Animal behaviour" "Geography and urban systems" -}}
+{{- $data := slice -}}
+{{- range where site.RegularPages "Section" "publication" -}}
+  {{- $t := intersect (.Params.tags | default slice) $themes -}}
+  {{- $authors := slice -}}
+  {{- range .Params.authors -}}
+    {{- $authors = $authors | append (cond (eq . "admin") "Iacopo Iacopini" .) -}}
+  {{- end -}}
+  {{- $data = $data | append (dict "title" .Title "year" (.Date.Format "2006") "venue" (.Params.publication | default "" | markdownify | plainify) "url" .RelPermalink "themes" $t "authors" $authors) -}}
+{{- end -}}
+<div class="collab-wrap" id="collab">
+  <svg id="collab-svg"></svg>
+  <div class="collab-legend" id="collab-legend"></div>
+  <div class="collab-panel" id="collab-panel"><span class="collab-x" id="collab-x">✕</span><div id="collab-panel-body"></div></div>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
+<script>
+(function(){
+var PUBS = {{ $data | jsonify | safeJS }};
+var EGO = "Iacopo Iacopini";
+var THEMES = [
+  {name:"Social networks and group interactions", short:"Social networks & groups", color:"#3f97a4"},
+  {name:"Contagion and tipping points", short:"Contagion & tipping points", color:"#d4504a"},
+  {name:"Discovery and innovation", short:"Discovery & innovation", color:"#e0a038"},
+  {name:"Network gastronomy", short:"Network gastronomy", color:"#e8843d"},
+  {name:"Ecological networks", short:"Ecological networks", color:"#56a768"},
+  {name:"Animal behaviour", short:"Animal behaviour", color:"#5b4fa3"},
+  {name:"Geography and urban systems", short:"Geography & urban systems", color:"#4d7fc8"},
+  {name:"Other", short:"Other topics", color:"#9aa5b1"}];
+var colorOf = {}; THEMES.forEach(function(t){ colorOf[t.name]=t.color; });
+function primary(p){ return p.themes && p.themes.length ? p.themes[0] : "Other"; }
+
+// people and their shared papers
+var people = {};
+PUBS.forEach(function(p, i){
+  p.id = "p"+i; p.theme = primary(p);
+  p.authors.forEach(function(a){
+    if (a === EGO) return;
+    if (!people[a]) people[a] = {name:a, papers:[]};
+    people[a].papers.push(p);
+  });
+});
+Object.values(people).forEach(function(a){
+  // colour = theme of most shared papers (each paper counted once, by its main theme); ties go to the most recent paper
+  var c = {}, last = {};
+  a.papers.forEach(function(p){ c[p.theme]=(c[p.theme]||0)+1; last[p.theme]=Math.max(last[p.theme]||0, +p.year); });
+  a.theme = Object.keys(c).sort(function(x,y){ return c[y]-c[x] || last[y]-last[x]; })[0];
+  a.counts = c;
+});
+var wrap = document.getElementById("collab"), W = wrap.clientWidth, H = wrap.clientHeight;
+var nodes = [{id:"ego", type:"ego", name:EGO}];
+PUBS.forEach(function(p){ nodes.push({id:p.id, type:"paper", pub:p, theme:p.theme}); });
+Object.values(people).forEach(function(a){ nodes.push({id:"a:"+a.name, type:"person", person:a, theme:a.theme, n:a.papers.length}); });
+var links = [];
+PUBS.forEach(function(p){
+  links.push({source:"ego", target:p.id, kind:"ego"});
+  p.authors.forEach(function(a){ if (a!==EGO) links.push({source:p.id, target:"a:"+a, kind:"pa"}); });
+});
+var maxN = d3.max(nodes.filter(n=>n.type==="person"), n=>n.n) || 1;
+function r(n){ return n.type==="ego" ? 34 : n.type==="paper" ? 6 : 5 + 9*Math.sqrt(n.n/maxN); }
+
+// theme anchors around a ring, so themes form neighbourhoods
+var anchor = {}; THEMES.forEach(function(t,k){ var a = -Math.PI/2 + k*2*Math.PI/THEMES.length; anchor[t.name] = {x: Math.cos(a), y: Math.sin(a)}; });
+
+var svg = d3.select("#collab-svg").attr("viewBox", [0,0,W,H]);
+var g = svg.append("g");
+var zoom = d3.zoom().scaleExtent([0.3,4]).on("zoom", function(e){ g.attr("transform", e.transform); g.selectAll(".cn-label").style("font-size", (10/Math.max(e.transform.k,0.6))+"px").attr("dy", function(d){ return r(d)+11/Math.max(e.transform.k,0.6); }); });
+svg.call(zoom);
+var link = g.append("g").selectAll("line").data(links).join("line").attr("class", d=>"cl cl-"+d.kind);
+var node = g.append("g").selectAll("g").data(nodes).join("g").attr("class", d=>"cn cn-"+d.type)
+  .call(d3.drag().on("start", ds).on("drag", dd).on("end", de));
+node.filter(d=>d.type!=="paper").append("circle").attr("r", r)
+  .attr("fill", d=>d.type==="ego" ? "#2b3a4a" : colorOf[d.theme]);
+node.filter(d=>d.type==="paper").append("path")
+  .attr("d", function(d){ var s=r(d); return "M0,"+(-s)+"L"+(s*0.75)+",0L0,"+s+"L"+(-s*0.75)+",0Z"; })
+  .attr("fill", d=>colorOf[d.theme]);
+svg.append("defs").append("clipPath").attr("id","collab-ego-clip").append("circle").attr("r",34);
+node.filter(d=>d.type==="ego").append("image").attr("href","/author/iacopo-iacopini/avatar.jpg")
+  .attr("x",-34).attr("y",-34).attr("width",68).attr("height",68)
+  .attr("preserveAspectRatio","xMidYMid slice").attr("clip-path","url(#collab-ego-clip)");
+node.filter(d=>d.type==="ego").append("circle").attr("r",34).attr("class","cn-ego-ring");
+node.filter(d=>d.type==="ego").append("text").attr("dy", 52).attr("text-anchor","middle").attr("class","cn-label-ego").text(EGO);
+node.filter(d=>d.type==="person").append("text").attr("dy", d=>r(d)+11).attr("text-anchor","middle").attr("class","cn-label").text(d=>d.person.name);
+node.append("title").text(d=> d.type==="paper" ? d.pub.title : d.type==="person" ? d.person.name : EGO);
+
+var R = Math.min(W,H)*0.36;
+var sim = d3.forceSimulation(nodes)
+  .force("link", d3.forceLink(links).id(d=>d.id).distance(d=>d.kind==="ego"?R*0.55:40).strength(d=>d.kind==="ego"?0.08:0.6))
+  .force("charge", d3.forceManyBody().strength(d=>d.type==="ego"?-900:d.type==="paper"?-60:-140))
+  .force("collide", d3.forceCollide(d=>d.type==="person"? r(d)+13 : r(d)+4).iterations(2))
+  .force("x", d3.forceX(d=> d.type==="ego" ? W/2 : W/2 + anchor[d.theme].x*R).strength(d=>d.type==="ego"?1:0.06))
+  .force("y", d3.forceY(d=> d.type==="ego" ? H/2 : H/2 + anchor[d.theme].y*R).strength(d=>d.type==="ego"?1:0.06))
+  .on("tick", function(){
+    link.attr("x1",d=>d.source.x).attr("y1",d=>d.source.y).attr("x2",d=>d.target.x).attr("y2",d=>d.target.y);
+    node.attr("transform", d=>"translate("+d.x+","+d.y+")");
+  });
+function fit(dur){
+  var xs=nodes.map(n=>n.x), ys=nodes.map(n=>n.y), pad=40;
+  var x0=d3.min(xs)-pad, x1=d3.max(xs)+pad, y0=d3.min(ys)-pad, y1=d3.max(ys)+pad;
+  var k=Math.min(W/(x1-x0), H/(y1-y0), 1.4);
+  svg.transition().duration(dur).call(zoom.transform, d3.zoomIdentity.translate(W/2-k*(x0+x1)/2, H/2-k*(y0+y1)/2).scale(k));
+}
+sim.stop(); for (var i=0;i<300;i++) sim.tick();
+link.attr("x1",d=>d.source.x).attr("y1",d=>d.source.y).attr("x2",d=>d.target.x).attr("y2",d=>d.target.y);
+node.attr("transform", d=>"translate("+d.x+","+d.y+")");
+fit(0);
+function ds(e,d){ if(!e.active) sim.alphaTarget(0.2).restart(); d.fx=d.x; d.fy=d.y; }
+function dd(e,d){ d.fx=e.x; d.fy=e.y; }
+function de(e,d){ if(!e.active) sim.alphaTarget(0); d.fx=null; d.fy=null; }
+
+// legend: hover a theme to highlight it
+var legend = d3.select("#collab-legend");
+legend.append("div").attr("class","collab-legend-title").text("Research themes");
+THEMES.forEach(function(t){
+  var row = legend.append("div").attr("class","collab-legend-row")
+    .on("mouseenter", function(){ highlight(t.name); }).on("mouseleave", function(){ highlight(null); });
+  row.append("span").attr("class","collab-dot").style("background", t.color);
+  row.append("span").text(t.short);
+});
+function highlight(theme){
+  node.classed("dim", d=> theme && d.type!=="ego" && !(d.type==="paper" ? (d.pub.themes.length?d.pub.themes:["Other"]).indexOf(theme)>=0 : d.theme===theme));
+  link.classed("dim", d=> !!theme);
+}
+
+// details panel
+var panel = document.getElementById("collab-panel"), body = document.getElementById("collab-panel-body");
+function item(p){ return '<div class="collab-paper"><a href="'+p.url+'">'+p.title+'</a><div class="collab-meta"><span class="collab-dot" style="background:'+colorOf[p.theme]+'"></span>'+(p.venue?p.venue+' · ':'')+p.year+'</div></div>'; }
+node.on("click", function(e,d){
+  e.stopPropagation();
+  var ps = d.type==="paper" ? [d.pub] : d.type==="person" ? d.person.papers : PUBS;
+  var head = d.type==="paper" ? '<div class="collab-kicker">Paper</div>' :
+    '<div class="collab-kicker">'+(d.type==="ego"?"All papers":"Co-author")+'</div><h3>'+(d.type==="ego"?EGO:d.person.name)+'</h3><div class="collab-count">'+ps.length+' shared paper'+(ps.length>1?'s':'')+'</div>' + (d.type==="person" ? '<div class="collab-themes">'+Object.keys(d.person.counts).sort(function(x,y){return d.person.counts[y]-d.person.counts[x];}).map(function(t){return '<span><span class="collab-dot" style="background:'+colorOf[t]+'"></span>'+((THEMES.find(function(z){return z.name===t;})||{short:t}).short)+' ('+d.person.counts[t]+')</span>';}).join('')+'</div>' : '');
+  if (d.type==="paper") head += '<h3>'+d.pub.title+'</h3><div class="collab-count">'+d.pub.authors.join(", ")+'</div>';
+  body.innerHTML = head + (d.type==="paper" ? item(d.pub) : ps.slice().sort((a,b)=>b.year-a.year).map(item).join(""));
+  panel.classList.add("on");
+});
+document.getElementById("collab-x").onclick = function(){ panel.classList.remove("on"); };
+svg.on("click", function(){ panel.classList.remove("on"); });
+})();
+</script>

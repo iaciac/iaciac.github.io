@@ -22,7 +22,7 @@ abstract: "This chapter looks at the spatial distribution and mobility patterns 
 # Summary. An optional shortened abstract.
 summary: ""
 
-tags: 
+tags: ["Geography and urban systems"]
 featured: false
 
 # links:

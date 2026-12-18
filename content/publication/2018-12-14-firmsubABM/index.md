@@ -28,7 +28,7 @@ THOFC within corporate structures cannot be underestimated."
 # Summary. An optional shortened abstract.
 summary: ""
 
-tags: ["Cities", "Firms", "Complex networks", "Tax havens"]
+tags: ["Cities", "Firms", "Complex networks", "Tax havens", "Geography and urban systems"]
 featured: false
 
 # links:

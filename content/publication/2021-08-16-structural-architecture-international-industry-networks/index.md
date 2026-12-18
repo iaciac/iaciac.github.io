@@ -21,7 +21,7 @@ abstract: Globalisation continuously produces novel economic relationships media
 # Summary. An optional shortened abstract.
 summary: ""
 
-tags: ["Core-periphery", "Multiplex", "Firms", "Complex networks"]
+tags: ["Core-periphery", "Multiplex", "Firms", "Complex networks", "Geography and urban systems"]
 featured: false
 
 # links:

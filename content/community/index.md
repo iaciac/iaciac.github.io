@@ -67,7 +67,7 @@ sections:
           </div>
         </div>
 
-        <p class="theme-all"><a href="/collab/">Explore the network of collaborators&nbsp;›</a></p>
+        <p class="theme-all"><a href="/collaborators/">Explore the network of collaborators&nbsp;›</a></p>
     design:
       columns: '1'
       spacing:

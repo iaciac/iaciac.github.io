@@ -21,7 +21,7 @@ abstract: This paper investigates the role of tax havens and offshore financial 
 # Summary. An optional shortened abstract.
 summary: ""
 
-tags: ["Cities", "Firms", "Complex networks", "Tax havens"]
+tags: ["Cities", "Firms", "Complex networks", "Tax havens", "Geography and urban systems"]
 featured: false
 
 # links:

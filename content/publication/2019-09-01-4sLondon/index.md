@@ -21,7 +21,7 @@ abstract: "Understanding the functional structure of contemporary cities can fin
 # Summary. An optional shortened abstract.
 summary: ""
 
-tags: ["Cities", "Entropy", "Forsquare", "Mobility", "London"]
+tags: ["Cities", "Entropy", "Forsquare", "Mobility", "London", "Geography and urban systems"]
 featured: false
 
 # links:

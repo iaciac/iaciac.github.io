@@ -37,7 +37,7 @@ main:
     parent: people
     weight: 1
   - name: Collaborators
-    url: /collab/
+    url: collaborators
     parent: people
     weight: 2
   - name: Community

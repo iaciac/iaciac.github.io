@@ -22,7 +22,7 @@ abstract: "Global economic activity is networked through cross‐national linkag
 # Summary. An optional shortened abstract.
 summary: ""
 
-tags: ["Corporate networks", "Cities", "Firms", "Brokerage"]
+tags: ["Corporate networks", "Cities", "Firms", "Brokerage", "Geography and urban systems"]
 featured: false
 
 # links:

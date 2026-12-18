@@ -146,4 +146,26 @@ sections:
       view: citation
       columns: '2'
 
+  - block: collection
+    id: geography-and-urban-systems
+    content:
+      title: Geography and urban systems
+      subtitle: 'How do people, places and firms connect, from city streets to the global economy?'
+      text: |
+        <img src="/themes/geography-and-urban-systems.jpg" alt="Figure illustrating geography and urban systems" class="theme-figure">
+
+        Cities and economies are made of connections: between people and places, and between firms across countries. Earlier work in the group used network science and data to study urban mobility and the global networks of firms.
+      count: 4
+      archive:
+        enable: true
+        text: All papers on geography and urban systems
+        link: /tag/geography-and-urban-systems/
+      filters:
+        folders:
+          - publication
+        tag: 'Geography and urban systems'
+    design:
+      view: citation
+      columns: '2'
+
 ---
