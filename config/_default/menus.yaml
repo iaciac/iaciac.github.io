@@ -4,24 +4,31 @@
 #   The weight parameter defines the order that the links will appear in.
 
 main:
-#  - name: Tour
-#    url: tour
-#    weight: 10
   - name: Home
     url: .
     weight: 10
   - name: Research
-    url: research
+    identifier: research
     weight: 15
-  - name: News
-    url: news
-    weight: 20
-  - name: Blog posts
-    url: posts
-    weight: 21
+  - name: Research themes
+    url: research
+    parent: research
+    weight: 1
   - name: Publications
     url: publication
-    weight: 30
+    parent: research
+    weight: 2
+  - name: News
+    identifier: news
+    weight: 20
+  - name: News
+    url: news
+    parent: news
+    weight: 1
+  - name: Blog posts
+    url: posts
+    parent: news
+    weight: 2
   - name: People
     identifier: people
     weight: 40
@@ -33,15 +40,17 @@ main:
     url: /collab/
     parent: people
     weight: 2
-#  - name: Events
-#    url: event
-#    weight: 50
   - name: Community
     url: community
     weight: 50
   - name: About
-    url: about
+    identifier: about
     weight: 60
+  - name: About me
+    url: about
+    parent: about
+    weight: 1
   - name: Contact
     url: contact
-    weight: 70
+    parent: about
+    weight: 2
