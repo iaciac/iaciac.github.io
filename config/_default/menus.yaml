@@ -23,13 +23,21 @@ main:
     url: publication
     weight: 30
   - name: People
-    url: people
+    identifier: people
     weight: 40
+  - name: Team
+    url: people
+    parent: people
+    weight: 1
+  - name: Collaborators
+    url: /collab/
+    parent: people
+    weight: 2
 #  - name: Events
 #    url: event
 #    weight: 50
-  - name: Collaborators
-    url: /collab/
+  - name: Community
+    url: community
     weight: 50
   - name: About
     url: about

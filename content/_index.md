@@ -120,6 +120,22 @@ sections:
       spacing:
         padding: ['30px', '0', '30px', '0']
 
+  - block: markdown
+    id: community
+    content:
+      title: Community
+      text: |
+        <div class="logo-strip"><a class="logo-tile t-cng" href="/community/#complexity-next-gen" title="Complexity Next Gen"><img src="/community/cng-logo-white.png" alt="Complexity Next Gen"></a><a class="logo-tile " href="/community/#complexity-72h" title="Complexity 72h"><img src="/community/complexity72h.jpg" alt="Complexity 72h"></a><a class="logo-tile " href="/community/#complexity-meets-heritage" title="Complexity Meets Heritage"><img src="/community/complexity-meets-heritage.png" alt="Complexity Meets Heritage"></a><a class="logo-tile t-crab" href="/community/#crab" title="CRAB"><img src="/community/crab.jpg" alt="CRAB"></a><a class="logo-tile t-topo" href="/community/#toponets" title="TopoNets"><img src="/community/toponets.jpg" alt="TopoNets"><span>TopoNets</span></a><a class="logo-tile " href="/community/#xgi" title="XGI"><img src="/community/xgi-logo.png" alt="XGI"></a></div>
+        <p class="theme-all"><a href="/community/">All community initiatives&nbsp;›</a></p>
+    design:
+      columns: '1'
+      background:
+        gradient_start: '#d9efff'
+        gradient_end: '#fffae0'
+        text_color_light: false
+      spacing:
+        padding: ['50px', '0', '40px', '0']
+
   - block: collection
     content:
       title: Latest News
