@@ -5,6 +5,24 @@ date: 2022-10-24
 type: landing
 
 sections:
+  - block: markdown
+    id: work-with-us
+    content:
+      title: ''
+      text: |
+        I am always happy to hear from people interested in network science and its applications.
+
+        - **PhD students:** funded openings are announced on [LinkedIn](https://www.linkedin.com/in/iacopiniiacopo/) and, when possible, in the [News](/news/). Feel free to get in touch to ask about upcoming opportunities.
+        - **Postdocs:** I am happy to support fellowship applications to be hosted at Northeastern University London, such as [Marie Skłodowska-Curie Postdoctoral Fellowships](https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships), [Newton International Fellowships](https://royalsociety.org/grants/newton-international/) and [Leverhulme Early Career Fellowships](https://www.leverhulme.ac.uk/early-career-fellowships), as well as other funding sources that we can explore together.
+        - **Visitors:** research visits by students and researchers are welcome. When writing, please mention your ideal start date and duration, how the visit would be funded, and a short idea for a project.
+        - **Collaborations:** I especially like working with domain experts from other fields, bringing together their questions and data with network methods.
+
+        *Tip: I get a lot of emails and sometimes miss some, sorry! A short CV and a few lines on your interests and on what you'd like to work on are enough. Please skip the generic, AI-written emails: two lines that are really yours work much better.*
+    design:
+      columns: '1'
+      spacing:
+        padding: ['40px', '0', '0', '0']
+
   - block: contact
     content:
       title: Contact

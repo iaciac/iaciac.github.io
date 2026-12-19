@@ -27,6 +27,16 @@ sections:
   - block: markdown
     content:
       title:
+      text: |
+        <p style="text-align:center">Interested in joining or visiting the group? See <a href="/contact/#work-with-us">how to get in touch</a>.</p>
+    design:
+      columns: '1'
+      spacing:
+        padding: ['0', '0', '30px', '0']
+
+  - block: markdown
+    content:
+      title:
       subtitle: ''
       text:
     design:
