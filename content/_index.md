@@ -107,7 +107,7 @@ sections:
           <div class="pi-text">
             <div class="pi-name">Iacopo Iacopini</div>
             <div class="pi-role">Associate Professor of Network Science · Network Science Institute, Northeastern University London</div>
-            <p class="pi-bio">I am a physicist working on interdisciplinary applications of complex networks, from social to ecological systems. <a href="/about/" class="pi-more">More about me&nbsp;›</a></p>
+            <p class="pi-bio">I am a network scientist working on collective behaviour, innovation and the structure of interactions, from pairs to groups, in social, animal and ecological systems. <a href="/about/" class="pi-more">More about me&nbsp;›</a></p>
             <div class="pi-links">
               <a href="https://scholar.google.co.uk/citations?user=2I-lM40AAAAJ"><i class="fas fa-graduation-cap"></i> Scholar</a>
               <a href="https://orcid.org/0000-0001-8794-6410"><i class="fab fa-orcid"></i> ORCID</a>

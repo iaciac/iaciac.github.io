@@ -20,15 +20,17 @@ organizations:
     url: "https://www.nulondon.ac.uk/"
 
 # Short bio (displayed in user profile at end of posts)
-bio: I am a physicist working on interdisciplinary applications of complex networks, from social to ecological systems.
+bio: I am a network scientist working on collective behaviour, innovation and the structure of interactions, from pairs to groups, in social, animal and ecological systems.
 
 interests:
   - Network Science
   - Higher-Order Networks
-  - Social & Ecological Systems
   - Behavioral Contagion
   - Group Dynamics
   - Discovery & Innovation Dynamics
+  - Animal & Ecological Networks
+  - Network Gastronomy
+  - Urban Networks
 
 education:
   courses:
@@ -87,7 +89,7 @@ user_groups:
   - Principal Investigator
 ---
 
-I am a physicist with a strong interest in interdisciplinary applications. My research combines network science, mathematical modelling and data to study social and ecological systems, from group interactions, contagion and discovery processes to food and animal behaviour. More on the [research themes](/research/).
+I am a network scientist with a background in physics. I develop models of collective behaviour, group interactions and innovation, and combine them with data to understand living systems: how behaviours spread in human and animal groups, how plants and pollinators choose their partners, and how individuals and communities explore and discover novelties. More on the [research themes](/research/).
 
 I am an Associate Professor in the [Network Science Institute](https://www.networkscienceinstitute.org/) at [Northeastern University London](https://www.nulondon.ac.uk/) and Affiliated Faculty in the [Department of Physics](https://cos.northeastern.edu/physics/) at [Northeastern University](https://www.northeastern.edu/).
 
