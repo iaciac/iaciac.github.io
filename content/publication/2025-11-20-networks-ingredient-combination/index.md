@@ -27,6 +27,15 @@ featured: false
 # links:
 # - name: ""
 #   url: ""
+links:
+- name: Northeastern Global News
+  url: https://news.northeastern.edu/2025/11/12/what-makes-cuisines-different-culinary-research/
+- name: Wired Italia
+  url: https://www.wired.it/article/matematica-del-sapore-indovinare-origine-di-una-ricetta-dalla-combinazione-ingredienti/
+- name: Phys.org
+  url: https://phys.org/news/2025-11-cuisines-broken-simple-culinary-fingerprints.html
+- name: Daily Mail
+  url: https://www.dailymail.com/sciencetech/article-15312957/British-food-better-American-food-map-ingredients.html
 url_pdf: "https://www.nature.com/articles/s41538-025-00588-4"
 url_code: "https://github.com/claudiocaprioli/ingredient-combination"
 url_dataset: ''

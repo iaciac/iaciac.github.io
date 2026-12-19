@@ -28,6 +28,11 @@ featured: true
 # links:
 # - name: ""
 #   url: ""
+links:
+- name: Le Monde
+  url: /news/2019-09-19-simplagion-lemonde/
+- name: CNRS
+  url: https://inp.cnrs.fr/sites/institut_inp/files/news/2019-08/19-08-Un%20nouveau%20mod%C3%A8le%20de%20contagion%20sociale%20pour%20tenir%20compte%20des%20effets%20de%20groupe.pdf
 url_pdf: "https://www.nature.com/articles/s41467-019-10431-6"
 url_code: "https://github.com/iaciac/simplagion"
 url_dataset: ''

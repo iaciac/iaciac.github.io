@@ -28,6 +28,10 @@ featured: true
 links:
 - name: Blog post
   url: /posts/temp-dyn-groups/
+- name: Northeastern Global News
+  url: https://news.northeastern.edu/2024/12/11/social-group-dynamics-holidays/
+- name: Phys.org
+  url: https://phys.org/news/2024-10-social-interactions-evolve-schools-reveals.html
 url_pdf: "https://www.nature.com/articles/s41467-024-50918-5"
 url_code: "https://github.com/iaciac/temporal-group-interactions"
 url_dataset: ''

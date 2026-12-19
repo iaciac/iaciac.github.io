@@ -28,6 +28,8 @@ featured: true
 links:
 - name: Blog post
   url: /posts/urnet/
+- name: Nature Italy
+  url: https://www.nature.com/articles/d43978-021-00001-0
 url_pdf: https://journals.aps.org/prl/pdf/10.1103/PhysRevLett.125.248301
 url_code: 'https://github.com/iaciac/interacting-discovery-processes-on-complex-networks'
 url_dataset: ''

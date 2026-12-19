@@ -28,6 +28,13 @@ featured: true
 # links:
 # - name: ""
 #   url: ""
+links:
+- name: Queen Mary news
+  url: https://www.qmul.ac.uk/news/latest-news/2018/se/mathematicians-develop-model-for-how-new-ideas-emerge-.html
+- name: Phys.org
+  url: https://phys.org/news/2018-01-mathematicians-ideas-emerge.html
+- name: ScienceDaily
+  url: https://www.sciencedaily.com/releases/2018/01/180124123053.htm
 url_pdf: "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.120.048301"
 url_code: "https://github.com/iaciac/ERRW"
 url_dataset: ''

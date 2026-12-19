@@ -27,6 +27,11 @@ featured: true
 # links:
 # - name: ""
 #   url: ""
+links:
+- name: Northeastern Global News
+  url: https://news.northeastern.edu/2025/11/24/why-fads-spread-social-contagion/
+- name: Phys.org
+  url: https://phys.org/news/2025-11-hidden-mechanics-fads-wildfire.html
 url_pdf: "https://journals.aps.org/prl/abstract/10.1103/z3d5-94zb"
 url_code: 
 url_dataset: ''
